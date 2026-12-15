@@ -8,7 +8,7 @@
   "packageRules": [
     {
       "matchManagers": ["git-submodules"],
-      "automerge": true,
+      "automerge": false,
       "ignoreTests": true
     }
   ]
