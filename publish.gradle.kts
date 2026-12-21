@@ -4,7 +4,7 @@ import org.gradle.api.artifacts.repositories.MavenArtifactRepository
 import org.gradle.api.artifacts.repositories.PasswordCredentials
 import org.gradle.api.publish.PublishingExtension
 
-val publishingProjects = setOf(":velocity-api", ":velocity-native", ":velocity-proxy")
+val publishingProjects = setOf(":velocity-api", ":velocity-proxy")
 
 fun configureRepository(project: Project) {
     val repositoryUrlProvider = project.providers.gradleProperty("MAVEN_URL")
