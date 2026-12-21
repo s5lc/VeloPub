@@ -44,5 +44,4 @@ jobs:
           -I ../publish.gradle.kts
           build
           :velocity-api:publish
-          :velocity-native:publish
           :velocity-proxy:publish
